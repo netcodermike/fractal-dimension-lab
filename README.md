@@ -14,11 +14,11 @@ Serve the repository with Python 3, then open http://127.0.0.1:8000/ in a curren
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them.
+Start with the provided example. Adjust the controls and select **Update** to recompute. Sliders refresh the result as you move them. Choose the Sierpiński triangle to compare a three-copy rule with the carpet and Cantor dust. Select **Three finest scales** to refit using only the smallest available boxes. The table identifies the measured scales used in the fit.
 
 ## Method
 
-At each scale, count the occupied grid boxes. Plot log(count) against log(1/box size). For these aligned self-similar shapes, the expected slope is log(copies) divided by log(scale factor).
+At each scale, count the occupied grid boxes. Fit a straight line to log(count) against log(1/box size) using the displayed scale selection. For these aligned self-similar shapes, the expected slope is log(copies) divided by log(scale factor).
 
 ## Verify
 
